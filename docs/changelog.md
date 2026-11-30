@@ -1,5 +1,30 @@
 # Changelogs
 
+## v1.0.0
+### Feat
+
+- Reworked the entry README into a landing page with a Performance section (a chart of iQS-Streampipe FPS per channel on EXMP-Q911 compared with another platform), a Demos table with launch commands and requirements, and a new iQ-Studio badge that follows the light and dark theme
+- Added model deploy tutorials for pose estimation, instance segmentation, and image classification under `tutorials/model-deploy/cv/`, with an overview page and screenshots for each of the `qc`, `eval`, and `test` modes
+- Added per-task iQ-Foundry model benchmarks for detection, pose, segmentation, and classification, each covering accuracy, on-device latency, and model size
+- Added the iQ-Foundry version to the benchmark environment
+- Added flow diagrams to the iqs-launcher guide that show how the image is found and how to prepare the Docker image `.tar`
+
+### Refactor
+
+- Reorganized the model deploy tutorials by task: `tutorials/model-deploy/cv/yolo26/` is now `tutorials/model-deploy/cv/detect/`, covering YOLOv10, YOLOv11, and YOLO26, and the shared flow images moved to `tutorials/model-deploy/cv/fig/`
+- Split the iQ-Foundry model benchmark in `benchmarks/iqf-models/` into one page per task, with `benchmarks/iqf-models/README.md` as the index
+- Restructured `docs/how-to-use-iqs-launcher.md` around how `iqs-launcher` finds the image, with the Online and Offline Mode sections replaced by one flow for when the platform cannot download the image
+- Renamed the `binaries/docker-images/` guide to Docker Image Archives and pointed it to the new launcher guide section
+- Removed the in-repo In the News page in favor of the [website](https://iqstudio.innodisk.com/in-the-news.html)
+
+### Fixes
+
+- Fixed the YOLO26 naming and the `varients` typo in the iQ-Foundry Model Selection Guide
+
+### Chore
+
+- Removed unreferenced images, the old architecture and roadmap figures, and unused tutorial screenshots, and replaced the logo with the new iQ-Studio logo
+
 ## v0.0.13
 ### Feat
 

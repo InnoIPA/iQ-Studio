@@ -59,7 +59,7 @@ These results provide comparison data rather than a universal model ranking. Sel
 The chart provides a visual comparison of mAP change and model invocation latency across runtime and precision combinations.
 
 > [!NOTE]
-> **Benchmark conversion configuration:** YOLOv10 and YOLOv26 used the one-to-many (`O2M`) output head, and their quantized conversions used the MSE quantization scheme. YOLOv11 used its default output head, and its quantized conversions used the MinMax quantization scheme.
+> **Benchmark conversion configuration:** YOLOv10 and YOLO26 used the one-to-many (`O2M`) output head, and their quantized conversions used the MSE quantization scheme. YOLOv11 used its default output head, and its quantized conversions used the MinMax quantization scheme.
 
 ## Results
 

@@ -49,11 +49,13 @@ Expected output: Markdown that uses the right names and wording, follows reposit
 - Store PNG, JPG, and GIF files in a `fig/` or `img/` directory beside the corresponding README.
 - Use standard Markdown image syntax when possible: `![alt text](./fig/image.png)`.
 - Use HTML image tags only when centering or width control is needed: `<div align="center"><img src="./fig/image.png" width="80%"></div>`.
+- Set `width` only. Do not set `height` as well, because it can distort the image.
 - Do not store images in the repo root or tutorial parent directories.
 
 ## Heading Strategy
 
-- Root `README.md` and `tutorials/applications/` must use:
+- Use exactly one `#` heading per page, the page title.
+- Root `README.md` and `tutorials/applications/` must use these as `##` headings:
   - `## How to Deploy`
   - `## How to Use`
 - `sdks/`, `avl/`, and `benchmarks/` may use contextual headings such as `## Testing Method` when the content requires it.
@@ -73,9 +75,12 @@ Expected output: Markdown that uses the right names and wording, follows reposit
 
 ## Notes And Links
 
-- Start `Note:`, `Notice:`, and `Warning:` messages as Markdown quotes.
-  - Correct: `> Note: This config is not default.`
-  - Tip style: `> 💡 **Tip:** ...`
+- Use only three callouts, each as a Markdown quote with a space after `>` and no bold:
+  - `> Note: This config is not default.`
+  - `> Warning: ...`
+  - `> 💡 Tip: ...`
+- Do not use `Notice:` or `Important:`; use `Note:` or `Warning:` instead.
+- Do not write `>Note:`, `> **Note:**`, or `> **Note**`.
 - Use relative links for local project files.
 - Do not use `file:///`, absolute drive paths, or absolute local paths in documentation links.
 - Use the target file basename as link text unless more context is needed.

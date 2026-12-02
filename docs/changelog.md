@@ -27,6 +27,7 @@
 ### Fixes
 
 - Fixed the YOLO26 naming and the `varients` typo in the iQ-Foundry Model Selection Guide
+- Corrected the IQ-8275 SoC part number and AI performance in the iQS-Streampipe multi-stream benchmark
 
 ### Chore
 

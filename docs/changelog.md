@@ -1,3 +1,10 @@
+<!--
+ Copyright (c) 2026 Innodisk Corp.
+
+ This software is released under the MIT License.
+ https://opensource.org/licenses/MIT
+-->
+
 # Changelogs
 
 ## v1.0.0
@@ -20,6 +27,7 @@
 ### Fixes
 
 - Fixed the YOLO26 naming and the `varients` typo in the iQ-Foundry Model Selection Guide
+- Corrected the IQ-8275 SoC part number and AI performance in the iQS-Streampipe multi-stream benchmark
 
 ### Chore
 

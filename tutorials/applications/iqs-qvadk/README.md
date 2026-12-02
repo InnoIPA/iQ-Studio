@@ -13,15 +13,11 @@ iqs-qvadk runs the default **PPE (Personal Protective Equipment) detection**, wh
 
 Other applications, such as DMS (Driver Monitoring System) and Smart City, are shown on the [preview page](../../sdks/iqs-qvadk/README.md#other-applications-preview-only) for demonstration only.
 
->Note: The demo GIF may take some time to load. If it does not appear immediately, please wait.
+> Note: The demo GIF may take some time to load. If it does not appear immediately, please wait.
 
-<br />
-<div align="center"><img width="80%" height="80%" src="./fig/architecture.svg"></div>
-<br />
+<div align="center"><img width="80%" src="./fig/architecture.svg"></div>
 
-<br />
-<div align="center"><img width="80%" height="80%" src="./fig/gif0.gif"></div>
-<br />
+<div align="center"><img width="80%" src="./fig/gif0.gif"></div>
 
 # How to Deploy
 
@@ -51,10 +47,10 @@ cd iQ-Studio
     ```
 
 2. You will see the PPE detection result on the screen.
-    >Note: The demo GIF may take some time to load. If it does not appear immediately, please wait.
+    > Note: The demo GIF may take some time to load. If it does not appear immediately, please wait.
 
     ![ppe demo](./fig/gif0.gif)
 
 # Switch to Other Applications
 
-For advanced features and usage examples, visit this [page](../../sdks/iqs-qvadk/README.md) to learn more.
+For advanced features and usage examples, see the [iqs-qvadk SDK guide](../../sdks/iqs-qvadk/README.md) to learn more.

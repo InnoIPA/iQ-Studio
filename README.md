@@ -10,7 +10,7 @@
   <div align="center"><picture>
       <source media="(prefers-color-scheme: dark)" srcset="./docs/fig/iQ-badge-white-studio.svg">
       <source media="(prefers-color-scheme: light)" srcset="./docs/fig/iQ-badge-ink-studio.svg">
-      <img width="30%" height="30%" alt="iQ Studio" src="./docs/fig/iQ-badge-ink-studio.svg">
+      <img width="30%" alt="iQ-Studio" src="./docs/fig/iQ-badge-ink-studio.svg">
     </picture></div>
   <br />
 
@@ -30,7 +30,7 @@
 
 # Performance
 
-**Measured, not claimed.** With 9 channels of 1080p video, iQS-Streampipe on the EXMC-Q911 (Qualcomm Dragonwing QCS9075) holds **28.41 FPS per channel**, against 7.58 on a GPU platform, about **3.7×** (same YOLOv10n INT8 model; one workload, not a general ranking). The scripts, configuration, and raw data are in [Benchmarks](./benchmarks/iq-9075/multi-stream/iqs-streampipe/README.md) so you can reproduce it on your own device.
+**Measured, not claimed.** With 9 channels of 1080p video, iQS-Streampipe on the EXMP-Q911 (Qualcomm Dragonwing QCS9075) holds **28.41 FPS per channel**, against 7.58 on a GPU platform, about **3.7×** (same YOLOv10n INT8 model; one workload, not a general ranking). The scripts, configuration, and raw data are in [Benchmarks](./benchmarks/iq-9075/multi-stream/iqs-streampipe/README.md) so you can reproduce it on your own device.
 
 <div align="center"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="./docs/fig/iqs-performance-dark.png">
@@ -102,7 +102,7 @@ iQ-Studio resources are grouped into categories based on functionality:
       </td>
     </tr>
     <tr>
-      <td><a href="./tutorials/avl/README.md">AVL(Approved Vendor List)</a></td>
+      <td><a href="./tutorials/avl/README.md">AVL (Approved Vendor List)</a></td>
       <td>Innodisk camera modules, camera adapter boards, and embedded peripheral modules validated on the platform, with steps to verify that each driver starts correctly.</td>
       <td>
         <ul>

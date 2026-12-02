@@ -6,7 +6,7 @@
 -->
 # iQ-Studio Contributor Tools
 
-This directory contains automation scripts designed to maintain the high quality and consistency of the iQ-Studio documentation. Contributors are encouraged to use these tools to ensure compliance with the [iq-studio-formatting](../.agents/skills/iq-studio-formatting/SKILL.md) standards before submitting a Pull Request.
+This directory contains automation scripts designed to maintain the high quality and consistency of the iQ-Studio documentation. Contributors are encouraged to use these tools to ensure compliance with the [iq-studio-docs](../.agents/skills/iq-studio-docs/SKILL.md) standards before submitting a Pull Request.
 
 ---
 

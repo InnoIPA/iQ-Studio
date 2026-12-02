@@ -11,7 +11,7 @@ This topic describes a multi-stream inference benchmark for the iQS-Streampipe
 application on the NVIDIA Jetson AGX Orin 32GB and the EXMP-Q911 platform.
 The purpose is to observe execution behavior as the number of channels
 increases. The results are not intended to be a general hardware performance
-ranking. For live multi-stream inference on the recording platform, please check [here](./fig/nv_qc_live.mp4).
+ranking. For live multi-stream inference on the recording platform, watch the [live multi-stream recording](./fig/nv_qc_live.mp4).
 
 - Application: [iQS-Streampipe](../../../../tutorials/applications/iqs-streampipe/README.md)
 - Task: object detection with an INT8 model
@@ -128,13 +128,13 @@ Below is an overview of how we conduct platform benchmark testing.
        --warmup_time 180 \
        --output ./logs/qcom_chX.txt
    ```
-   ![output.png](./fig/output_qualcomm.png)
+   ![EXMP-Q911 benchmark output: per-channel inference time and FPS for 9 channels](./fig/output_qualcomm.png)
 
 
 ### NVIDIA Jetson AGX Orin 32GB procedure
 
 1. Download the archive using the following command.
-   ```
+   ```bash
    wget https://github.com/InnoIPA/iQ-Studio/releases/download/v0.0.6/benchmark_nvidia_sources.tar.gz
    ```
 
@@ -162,4 +162,4 @@ Below is an overview of how we conduct platform benchmark testing.
        --warmup_time 180 \
        --output ./logs/nv_chX.txt
    ```
-   ![output.png](./fig/output_nvidia.png)
+   ![NVIDIA Jetson AGX Orin benchmark output: per-channel inference time and FPS for 9 channels](./fig/output_nvidia.png)

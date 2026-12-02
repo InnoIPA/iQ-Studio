@@ -84,7 +84,7 @@ Prefer the repository's existing Conventional Commit style:
 | `revert` | Reverting an earlier commit; include the reverted commit reference when known. |
 | `merge` | Branch merge commits when preserving a merge-generated message. |
 
-Use sentence case after the prefix, keep the subject concise, and do not end it with a period.
+Start the subject in lowercase after the prefix (for example `docs: fix YOLO26 typos`), keep it concise, and do not end it with a period. Keep product names and acronyms in their official capitalization.
 
 Examples:
 

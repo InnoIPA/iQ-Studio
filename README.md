@@ -10,7 +10,7 @@
   <div align="center"><picture>
       <source media="(prefers-color-scheme: dark)" srcset="./docs/fig/iQ-badge-white-studio.svg">
       <source media="(prefers-color-scheme: light)" srcset="./docs/fig/iQ-badge-ink-studio.svg">
-      <img width="30%" alt="iQ Studio" src="./docs/fig/iQ-badge-ink-studio.svg">
+      <img width="30%" alt="iQ-Studio" src="./docs/fig/iQ-badge-ink-studio.svg">
     </picture></div>
   <br />
 
@@ -102,7 +102,7 @@ iQ-Studio resources are grouped into categories based on functionality:
       </td>
     </tr>
     <tr>
-      <td><a href="./tutorials/avl/README.md">AVL(Approved Vendor List)</a></td>
+      <td><a href="./tutorials/avl/README.md">AVL (Approved Vendor List)</a></td>
       <td>Innodisk camera modules, camera adapter boards, and embedded peripheral modules validated on the platform, with steps to verify that each driver starts correctly.</td>
       <td>
         <ul>

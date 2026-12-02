@@ -63,7 +63,7 @@ sudo systemctl restart udev
 
 > **Reference**: Qualcomm [Flash software images → *Update udev rules (one-time prerequisite)*](https://docs.qualcomm.com/doc/80-70030-254/topic/flash_images.html#update-udev-rules-one-time-prerequisite)
 
-## Step 1: Prepare the Board for Flashing
+## Step 1. Prepare the Board for Flashing
 
 Set the jumper on the bottom side of the board to `EDL mode`.
 
@@ -77,7 +77,7 @@ Please also confirm that all boot mode DIP switches are set to `ON`, as shown be
     <img src="../iq-9075/fig/boot_mode_ufs.png" style="width:50%;">
   </p>
 
-## Step 2: Connect the Target
+## Step 2. Connect the Target
 
 Connect the USB cable between the host (Type-A end) and the port labeled `Flash / ADB` on the target device (Type-C end).
 
@@ -100,7 +100,7 @@ Connect the USB cable between the host (Type-A end) and the port labeled `Flash 
 
 > **Reference**: Qualcomm [Flash software images → *Force the device into EDL mode → Manual*](https://docs.qualcomm.com/doc/80-70030-254/topic/flash_images.html#manual) — connecting the Type-C cable to the host is part of the manual EDL entry procedure.
 
-## Step 3: Power On and Verify EDL Mode
+## Step 3. Power On and Verify EDL Mode
 
 Connect the power supply and press the power button.
 
@@ -139,7 +139,7 @@ If the device does not show up, see [Troubleshooting](#troubleshooting).
 
 > **Reference**: Qualcomm [Flash software images → *Force the device into EDL mode*](https://docs.qualcomm.com/doc/80-70030-254/topic/flash_images.html#force-the-device-into-edl-mode) — the `lsusb` check for `05c6:9008` is the EDL verification step described there.
 
-## Step 4: Flash the Image
+## Step 4. Flash the Image
 
 1. Extract the image package provided by Innodisk on the host, and enter the folder.
 
@@ -186,7 +186,7 @@ If the flashing process completes successfully, you will see output similar to t
 
 > **Reference**: Qualcomm [Flash software images → *Flash the software → Using QDL*](https://docs.qualcomm.com/doc/80-70030-254/topic/flash_images.html#using-qdl) — same `qdl --storage ufs prog_firehose_ddr.elf rawprogram*.xml patch*.xml` command; the Innodisk package already bundles all required files, so no extra image-path setup is needed.
 
-## Step 5: Switch Back to Normal Boot Mode
+## Step 5. Switch Back to Normal Boot Mode
 
 Power off the device and set the jumper on the bottom side of the board back to `Normal mode`. The DIP switches need no change — they stay `ON` the whole time.
 
@@ -196,7 +196,7 @@ Power off the device and set the jumper on the bottom side of the board back to 
 
 > **Reference**: Qualcomm [Flash software images → *Force the device into EDL mode → Manual*](https://docs.qualcomm.com/doc/80-70030-254/topic/flash_images.html#manual) — corresponds to Qualcomm's note to disable the EDL switch after flashing completes; on the Q911/A100 this means moving the jumper back to `Normal mode`.
 
-## Step 6: Boot and Confirm
+## Step 6. Boot and Confirm
 
 Connect a DisplayPort monitor, power on the device, and let it boot. Seeing the system desktop on the screen means the image was flashed successfully.
 

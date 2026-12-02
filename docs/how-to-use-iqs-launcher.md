@@ -91,7 +91,7 @@ Use this section when the platform has no network, or cannot reach Docker Hub. Y
 
 <div align="center"><img width="80%" src="./fig/iqs-tar-prepare-flow.svg"></div>
 
-### Step 1: Download the Image on a Host PC
+### Step 1. Download the Image on a Host PC
 
 > Note: This step requires internet access on the host PC. If you cannot access Docker Hub, contact Innodisk to obtain the `.tar`.
 
@@ -130,7 +130,7 @@ Use this section when the platform has no network, or cannot reach Docker Hub. Y
 
     The result is a `.tar` file ready to transfer to the platform.
 
-### Step 2: Transfer the Archive to the Platform
+### Step 2. Transfer the Archive to the Platform
 
 1. Prepare a USB flash drive.
 2. Copy the `.tar` to the USB drive, then insert it into the platform.
@@ -177,7 +177,7 @@ Use this section when the platform has no network, or cannot reach Docker Hub. Y
             └── iqs-vlm-demo.tar  <-- your .tar
     ```
 
-### Step 3: Launch the Application
+### Step 3. Launch the Application
 
 Run `iqs-launcher` with the same version you downloaded. `iqs-launcher` finds the `.tar` at Step 2 and loads it directly.
 

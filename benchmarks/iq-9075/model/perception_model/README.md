@@ -5,7 +5,7 @@
  https://opensource.org/licenses/MIT
 -->
 
-# Perception AI benchmark between IQ-9075 EVK and NVIDIA Jetson AGX Orin
+# Perception AI benchmark between EXMP-Q911 and NVIDIA Jetson AGX Orin
 
 We conducted a benchmark comparison between two AI computing platforms with similar specifications, evaluating an NPU-based system and a GPU-based system. This benchmark aims to provide a reference for users who prioritize power efficiency and inference performance.
 

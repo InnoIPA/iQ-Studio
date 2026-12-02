@@ -21,7 +21,7 @@ Use these names and capitalization. Qualcomm and third-party names follow the ve
 - NVIDIA: `NVIDIA Jetson AGX Orin`, `NVIDIA Jetson Orin NX`. After the first mention in a page, `Jetson AGX Orin` and `Jetson Orin NX` are fine. Memory size stays attached in product names, such as `NVIDIA Jetson Orin NX 16GB`.
 - Innodisk platforms: `EXMP-Q911`, `EXEC-Q911`
 - Innodisk software: `iQ-Studio`, `iQ-Foundry`, `iqs-launcher`, `iQS-Streampipe`, `iQS-VLM`, `iQS-QVADK`, `iQS-YOLOv10n`, `InnoPPE`
-- Runtimes and tools: `LiteRT`, `ONNX Runtime`, `TensorRT`, `GenieX`, `Open WebUI`, `Docker`, `Ubuntu`, `Yocto Linux`. Use `TFLite` only for the file format, such as `.tflite`, and for version numbers.
+- Runtimes and tools: `LiteRT`, `ONNX Runtime`, `TensorRT`, `GenieX`, `Open WebUI`, `Docker`, `Ubuntu`, `Yocto Linux`. `TFLite` and `LiteRT` are not interchangeable: write whichever the content actually uses, and do not rename one to the other.
 - Legacy name: `OGenie` appears only when describing iQ-Studio versions earlier than `v0.0.12`.
 - Interfaces and terms: `UVC Camera`, `MIPI CSI-2`, `GMSL`, `ADB`, `NPU`, `SoC`, `BSP`, `QLI`
 - Avoid informal or incorrect variants such as `qcom`, `AGX ORIN`, `NVIDIA AGX Orin`, `EXMC-Q911`, `nvidia agx thin`, `Hexagon HTP` in prose, or inconsistent product casing.
@@ -116,11 +116,12 @@ When creating or restructuring a page, read `references/page-types.md` for the s
 
 ## Notes And Links
 
-- Use only three callouts, each as a Markdown quote with a space after `>` and no bold:
+- Use only three callouts plus `Reference`, each as a Markdown quote with a space after `>`. The three callouts use no bold:
   - `> Note: This config is not default.`
   - `> Warning: ...`
   - `> 💡 Tip: ...`
 - Do not use `Notice:` or `Important:`; use `Note:` or `Warning:` instead.
+- Use `> **Reference**: ...` to point to an external source document, such as Qualcomm documentation. It is the only callout that keeps a bold label.
 - Do not write `>Note:`, `> **Note:**`, or `> **Note**`.
 - Use relative links for local project files.
 - Do not use `file:///`, absolute drive paths, or absolute local paths in documentation links.

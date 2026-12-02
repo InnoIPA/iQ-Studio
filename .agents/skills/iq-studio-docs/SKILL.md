@@ -85,6 +85,10 @@ Do not add it to skill files, which must start with frontmatter, or to `AGENTS.m
   - Avoid: `![output.png](./fig/output.png)`
 - Do not use `<br />` to add vertical space around images or text. Use blank lines.
 
+## Page Types
+
+When creating or restructuring a page, read `references/page-types.md` for the standard sections of each page type.
+
 ## Heading Strategy
 
 - Use exactly one `#` heading per page, the page title.

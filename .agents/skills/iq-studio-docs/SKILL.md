@@ -27,6 +27,8 @@ Expected output: Markdown that uses the right names and wording, follows reposit
   - `GenieX`
   - `InnoPPE`
   - `Yocto Linux`
+  - `BSP`
+  - `QLI`
 - Avoid informal or incorrect variants such as `qcom`, `AGX ORIN`, `nvidia agx thin`, or inconsistent product casing.
 - Do not invent new product names or abbreviations.
 
@@ -53,7 +55,7 @@ Expected output: Markdown that uses the right names and wording, follows reposit
 - Do not use `please` in instructions. Use `Please refer to` only when the sentence is a plain pointer.
 - Say why before the command when the purpose is not obvious, then show the command, then show or describe the expected result.
 - Put prerequisites (versions, hardware, accounts) before the steps that need them, not inside the steps.
-- Expand an abbreviation the first time it appears on a page, unless it is a product or interface name from Nomenclature. For example, write `Yocto (QLI)` and explain what QLI is where it first appears.
+- Expand an abbreviation the first time it appears on a page, unless it is listed in Nomenclature. For example, write `QVADK (Qualcomm Vision AI Demo Kit)` the first time on a page; `BSP` and `QLI` need no expansion.
 
 ## Numbers
 

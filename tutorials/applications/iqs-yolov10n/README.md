@@ -6,7 +6,7 @@
 -->
 # YOLOv10n INT8 Inference on GPU and NPU
 
-![output.gif](./fig/gif0.gif)
+![YOLOv10n person detection on NVIDIA Jetson AGX Orin (left) and EXMP-Q911 (right) side by side](./fig/gif0.gif)
 
 > Note: The demo GIF may take some time to load. If it does not appear immediately, please wait.
 

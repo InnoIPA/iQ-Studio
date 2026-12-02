@@ -5,7 +5,7 @@
  https://opensource.org/licenses/MIT
 -->
 
-# Perception AI benchmark between IQ-9075 EVK and NVIDIA AGX Orin
+# Perception AI benchmark between IQ-9075 EVK and NVIDIA Jetson AGX Orin
 
 We conducted a benchmark comparison between two AI computing platforms with similar specifications, evaluating an NPU-based system and a GPU-based system. This benchmark aims to provide a reference for users who prioritize power efficiency and inference performance.
 
@@ -22,7 +22,7 @@ We conducted a benchmark comparison between two AI computing platforms with simi
 
 ## Benchmark Results
 
-![image.png](./fig/results.png)
+![Average FPS of six vision models on QCS9075 (EXMP-Q911) and NVIDIA Jetson AGX Orin](./fig/results.png)
 
 ## Conclusion
 
@@ -65,7 +65,7 @@ We executed benchmarks on the following AI models using both platforms. For each
     # Example output:Timings (microseconds): count=100 first=10390 curr=8377 min=8359 max=10453 avg=9329.78 std=493
     ```
 
-### NVIDIA AGX Orin (TensorRT):
+### NVIDIA Jetson AGX Orin (TensorRT):
 
 1. Get the float32 ONNX model from the official repository or Qualcomm AI Hub.
     

@@ -222,9 +222,7 @@ Open `config.json` in `benchmarks/iq-9075/multi-stream/iqs-qvadk-scaling/` and e
 vi config.json
 ```
 
-<br />
 <div align="center"><img width="80%" src="./fig/config.png"></div>
-<br />
 
 - **Video:** the default `source_path` is `videos/adb/ppe/road.mp4`, the 1080p
   demo video in the image. To use your own video, first copy the file to the

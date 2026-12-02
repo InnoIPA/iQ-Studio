@@ -15,13 +15,9 @@ Other applications, such as DMS (Driver Monitoring System) and Smart City, are s
 
 > Note: The demo GIF may take some time to load. If it does not appear immediately, please wait.
 
-<br />
 <div align="center"><img width="80%" src="./fig/architecture.svg"></div>
-<br />
 
-<br />
 <div align="center"><img width="80%" src="./fig/gif0.gif"></div>
-<br />
 
 # How to Deploy
 

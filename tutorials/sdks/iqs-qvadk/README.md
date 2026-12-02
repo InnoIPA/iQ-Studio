@@ -9,9 +9,7 @@
 
 This page lists the applications of iqs-qvadk and shows how to switch between them. To deploy and run iqs-qvadk for the first time, see the [application guide](../../applications/iqs-qvadk/README.md).
 
-<br />
 <div align="center"><img width="80%" src="./fig/architecture.svg"></div>
-<br />
 
 > Note: The demo GIFs may take some time to load. If one does not appear immediately, please wait.
 

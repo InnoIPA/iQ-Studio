@@ -11,13 +11,9 @@ Streampipe is a C++ GStreamer and OpenCV-based multi-stream video processing pi
 The set IDs are ordered on the screen from left to right, then from top to bottom
 > Note: The demo GIF may take some time to load. If it does not appear immediately, please wait.
 
-<br />
 <div align="center"><img width="80%" src="./fig/image0.png"></div>
-<br />
 
-<br />
 <div align="center"><img width="80%" src="./fig/gif0.gif"></div>
-<br />
 
 # How to Deploy
 
@@ -56,7 +52,7 @@ cd iQ-Studio
 2. You will see it on the screen.
     > Note: The demo GIF may take some time to load. If it does not appear immediately, please wait.
     
-    ![Recording 2025-08-13 at 15.22.58.gif](./fig/gif1.gif)
+    ![iQS-Streampipe showing nine video channels with person detection and FPS overlay](./fig/gif1.gif)
 
 # How to Change the Custom Model and Video Source
 

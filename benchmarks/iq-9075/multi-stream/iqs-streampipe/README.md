@@ -128,7 +128,7 @@ Below is an overview of how we conduct platform benchmark testing.
        --warmup_time 180 \
        --output ./logs/qcom_chX.txt
    ```
-   ![output.png](./fig/output_qualcomm.png)
+   ![EXMP-Q911 benchmark output: per-channel inference time and FPS for 9 channels](./fig/output_qualcomm.png)
 
 
 ### NVIDIA Jetson AGX Orin 32GB procedure
@@ -162,4 +162,4 @@ Below is an overview of how we conduct platform benchmark testing.
        --warmup_time 180 \
        --output ./logs/nv_chX.txt
    ```
-   ![output.png](./fig/output_nvidia.png)
+   ![NVIDIA Jetson AGX Orin benchmark output: per-channel inference time and FPS for 9 channels](./fig/output_nvidia.png)

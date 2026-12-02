@@ -58,11 +58,10 @@ Do not add it to skill files, which must start with frontmatter, or to `AGENTS.m
 
 ## Writing Principles
 
-- Write for a user who has the board and wants to run the demo. Address them as `you`; do not use `we`.
+- Write for a user who has the board and wants to run the demo.
 - Write each step as an imperative sentence with one action:
   - Better: "Connect the EXMP-Q911 target to the host with a USB-C cable."
   - Avoid: "Please make sure that the cable is connected and then check the host."
-- Do not use `please` in instructions. Use `Please refer to` only when the sentence is a plain pointer.
 - Say why before the command when the purpose is not obvious, then show the command, then show or describe the expected result.
 - Put prerequisites (versions, hardware, accounts) before the steps that need them, not inside the steps.
 - Expand an abbreviation the first time it appears on a page, unless it is listed in Nomenclature. For example, write `QVADK (Qualcomm Vision AI Demo Kit)` the first time on a page; `BSP` and `QLI` need no expansion.

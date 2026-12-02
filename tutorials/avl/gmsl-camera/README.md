@@ -1,3 +1,10 @@
+<!--
+ Copyright (c) 2026 Innodisk Corp.
+
+ This software is released under the MIT License.
+ https://opensource.org/licenses/MIT
+-->
+
 # GMSL Camera
 
 GMSL provides a highly flexible interface for camera installation. 

@@ -1,3 +1,10 @@
+<!--
+ Copyright (c) 2026 Innodisk Corp.
+
+ This software is released under the MIT License.
+ https://opensource.org/licenses/MIT
+-->
+
 # Model Deploy: Computer Vision Tutorials
 
 These tutorials follow the [iQ-Foundry](https://github.com/InnoIPA/iQ-Foundry) workflow for EXMP-Q911 (Qualcomm QCS9075). Each one walks through the same three modes (`qc`, `eval`, `test`) for one task: convert a model, check its accuracy, and run it on the target through ADB.

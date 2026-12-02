@@ -1,3 +1,10 @@
+<!--
+ Copyright (c) 2026 Innodisk Corp.
+
+ This software is released under the MIT License.
+ https://opensource.org/licenses/MIT
+-->
+
 # Q911 Image Flashing Guide
 
 This guide provides instructions for flashing or updating the system image on the Q911 platforms, including EXEC-Q911 and APEX-A100.
@@ -11,7 +18,7 @@ For Ubuntu, you can choose either of the following:
 - Contact Innodisk sales to obtain a validated Innodisk-ported image — see [iQ-ubuntu__manifest](https://github.com/InnoIPA/iQ-ubuntu__manifest) (no longer maintained since v2.5.1; merged into meta-iQ__manifest) for the available versions.
 - Package your own Ubuntu image from the Innodisk image package by following [recipes-ubuntu/README.md](https://github.com/InnoIPA/meta-iQ__manifest/blob/main/recipes-ubuntu/README.md) in meta-iQ__manifest. Innodisk does not validate a self-packaged image, so test the IO functions yourself.
 
-> **Note**
+> Note:
 > - Yocto Linux and Ubuntu images are flashed with exactly the same procedure below.
 > - Boards ship with the initial provisioning (UFS provisioning / SAIL) already completed at the factory. You can flash the image directly — the one-time provisioning steps ([*Provision UFS*](https://docs.qualcomm.com/doc/80-70030-254/topic/flash_images.html#provision-ufs-one-time-prerequisite) / [*Flash SAIL*](https://docs.qualcomm.com/doc/80-70030-254/topic/flash_images.html#flash-sail-one-time-prerequisite)) described in Qualcomm's documentation are **not** needed.
 

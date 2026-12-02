@@ -41,7 +41,7 @@ For `v0.0.10`, run `git checkout v0.0.10` in the `iQ-Studio` directory before `.
     ```
     
     <br />
-    <div align="center"><img width="35%" height="35%" src="./fig/image1.png"></div>
+    <div align="center"><img width="35%" src="./fig/image1.png"></div>
     <br />
     
 2. Open the `config.json` file in the current directory
@@ -52,7 +52,7 @@ For `v0.0.10`, run `git checkout v0.0.10` in the `iQ-Studio` directory before `.
     vim config.json
     ```
     <br />
-    <div align="center"><img width="80%" height="80%" src="./fig/image2.png"></div>
+    <div align="center"><img width="80%" src="./fig/image2.png"></div>
     <br />
     
 3. Modify `config.json`. We have changed the video under `id: 1` to `coco_detect.mp4`. You may replace coco_detect.mp4 with your own video file if desired.
@@ -62,7 +62,7 @@ For `v0.0.10`, run `git checkout v0.0.10` in the `iQ-Studio` directory before `.
     Enter the Relative Path into the config file.
 
     <br />
-    <div align="center"><img width="80%" height="80%" src="./fig/image3.png"></div>
+    <div align="center"><img width="80%" src="./fig/image3.png"></div>
     <br />
     
 4. After you finish modifying.
@@ -82,23 +82,23 @@ For `v0.0.10`, run `git checkout v0.0.10` in the `iQ-Studio` directory before `.
     ```
     
 6. Change the display of ID 1 to the specified view.
-    >Note: The demo GIF may take some time to load. If it does not appear immediately, please wait.
+    > Note: The demo GIF may take some time to load. If it does not appear immediately, please wait.
 
     <br />
-    <div align="center"><img width="80%" height="80%" src="./fig/gif2.gif"></div>
+    <div align="center"><img width="80%" src="./fig/gif2.gif"></div>
     <br />
 
 ## How to use a UVC camera to capture video frames for real-time prediction.
->Note: The demo GIF may take some time to load. If it does not appear immediately, please wait.
+> Note: The demo GIF may take some time to load. If it does not appear immediately, please wait.
 
 - When a UVC camera's USB plug is connected to the platform's USB port, the video prediction will automatically switch to and display the real-time prediction results from the UVC camera feed.
 - When multiple cameras are plugged in, the results will be replaced based on channels, starting with channel 0, then channel 1, and so on.
 
 <br />
-<div align="center"><img width="80%" height="80%" src="./fig/gif0.gif"></div>
+<div align="center"><img width="80%" src="./fig/gif0.gif"></div>
 <br />
 
-> Notice: Due to limited bandwidth, using more than 3 UVC cameras will cause video lag. If you use more than 4 cameras, it will cause an unexpected bug.
+> Note: Due to limited bandwidth, using more than 3 UVC cameras will cause video lag. If you use more than 4 cameras, it will cause an unexpected bug.
 
 ## Known Issue
 The current Qualcomm codec driver may under certain conditions, cause the system to restart unexpectedly. If this occurs, re-run the process to continue.

@@ -1,3 +1,10 @@
+<!--
+ Copyright (c) 2026 Innodisk Corp.
+
+ This software is released under the MIT License.
+ https://opensource.org/licenses/MIT
+-->
+
 # Q911 — Yocto Linux Interaction Guide
 
 This guide covers system interaction on Yocto Linux, the OS pre-flashed from [meta-iQ__manifest](https://github.com/InnoIPA/meta-iQ__manifest).

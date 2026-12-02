@@ -142,7 +142,7 @@ down cleanly and prints:
 GenieX VLM Demo stopped and exited cleanly.
 ```
 
-> **Important:** Always stop the demo with `q` or `Ctrl+C`. Killing the
+> Warning: Always stop the demo with `q` or `Ctrl+C`. Killing the
 > container (for example with `docker rm -f`) can leave NPU memory reserved
 > until the platform is rebooted.
 
@@ -172,7 +172,7 @@ Logs are saved on the platform in `/var/lib/iqs-vlm-demo/logs`.
 
 # Chat with the Model through Open WebUI
 
-For advanced features and usage examples, visit this [page](../../sdks/iqs-vlm/README.md) to learn more.
+For advanced features and usage examples, see the [iqs-vlm SDK guide](../../sdks/iqs-vlm/README.md) to learn more.
 
 # Reference
 

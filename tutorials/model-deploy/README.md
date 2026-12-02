@@ -1,3 +1,10 @@
+<!--
+ Copyright (c) 2026 Innodisk Corp.
+
+ This software is released under the MIT License.
+ https://opensource.org/licenses/MIT
+-->
+
 # Model Deploy: End-to-End Guides for Converting, Optimizing, and Running AI Models on the Target Platform
 
 The iQ-Studio Model Deploy feature, provided by [iQ-Foundry](https://github.com/InnoIPA/iQ-Foundry), offers an end-to-end workflow for preparing AI models for deployment on the target platform. The flow covers model quantization, model conversion, quality assurance, and target inference so users can move from a training artifact to deployable outputs with a guided process.

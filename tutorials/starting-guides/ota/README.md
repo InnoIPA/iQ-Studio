@@ -1,3 +1,10 @@
+<!--
+ Copyright (c) 2026 Innodisk Corp.
+
+ This software is released under the MIT License.
+ https://opensource.org/licenses/MIT
+-->
+
 # Qualcomm OTA Guide
 
 This guide provides instructions for updating firmware and operating systems on Qualcomm Linux platforms using Capsule and OSTree update methods.
@@ -18,7 +25,7 @@ The following diagram illustrates the software stack transition and the position
 ### 1. Prepare the .capsule file
 Please refer to [Generate Capsule](https://github.com/quic/cbsp-boot-utilities/tree/main/uefi_capsule_generation) for detailed generation instructions.
 
-> 🔔 **Note:** The `-fwver` option is used with `capsule_creator.py` to specify the firmware version number.
+> Note: The `-fwver` option is used with `capsule_creator.py` to specify the firmware version number.
 
 ### 2. Update the .capsule file
 Refer to the [Capsule update flow](https://docs.qualcomm.com/doc/80-70020-27/topic/ota_update_for_qualcomm_linux.html#capsule-update-flow) for the execution process.

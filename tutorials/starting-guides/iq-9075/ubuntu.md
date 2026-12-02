@@ -1,3 +1,10 @@
+<!--
+ Copyright (c) 2026 Innodisk Corp.
+
+ This software is released under the MIT License.
+ https://opensource.org/licenses/MIT
+-->
+
 # Q911 — Ubuntu Interaction Guide
 
 This guide covers system interaction on Ubuntu, using the Innodisk-ported image tracked in [iQ-ubuntu__manifest](https://github.com/InnoIPA/iQ-ubuntu__manifest) (no longer maintained since v2.5.1; merged into [meta-iQ__manifest](https://github.com/InnoIPA/meta-iQ__manifest)).
@@ -22,7 +29,7 @@ After the system boots, you can access the platform using one of the following m
 
 ### First-Boot Network Setup
 
-> Notice: Ubuntu does not bring up Ethernet on first boot. Before any network operation, install the `iq-ubuntu*.deb` post-flash networking package — install steps in the [iQ-ubuntu__manifest debian package part](https://github.com/InnoIPA/iQ-ubuntu__manifest).
+> Note: Ubuntu does not bring up Ethernet on first boot. Before any network operation, install the `iq-ubuntu*.deb` post-flash networking package — install steps in the [iQ-ubuntu__manifest debian package part](https://github.com/InnoIPA/iQ-ubuntu__manifest).
 
 ### Default Credentials
 

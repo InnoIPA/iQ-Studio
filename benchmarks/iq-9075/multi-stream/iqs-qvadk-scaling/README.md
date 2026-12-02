@@ -223,7 +223,7 @@ vi config.json
 ```
 
 <br />
-<div align="center"><img width="80%" height="80%" src="./fig/config.png"></div>
+<div align="center"><img width="80%" src="./fig/config.png"></div>
 <br />
 
 - **Video:** the default `source_path` is `videos/adb/ppe/road.mp4`, the 1080p

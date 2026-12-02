@@ -1,3 +1,10 @@
+<!--
+ Copyright (c) 2026 Innodisk Corp.
+
+ This software is released under the MIT License.
+ https://opensource.org/licenses/MIT
+-->
+
 # Flashing from a Windows Host
 
 This page covers the Windows-specific parts of the [Q911 Image Flashing Guide](./README.md). The board-side steps — EDL jumper, DIP switches, cabling, and power-on — are exactly the same, so follow the main guide for those and come back here for the host-side setup, the EDL check, and the flashing command.

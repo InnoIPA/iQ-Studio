@@ -59,7 +59,7 @@ These results provide comparison data rather than a universal model ranking. Sel
 The chart provides a visual comparison of mAP change and model invocation latency across runtime and precision combinations.
 
 > [!NOTE]
-> **Benchmark conversion configuration:** YOLO26n-pose used the one-to-many (`O2M`) output head, and its quantized conversions used the MSE quantization scheme.
+> Note: YOLO26n-pose used the one-to-many (`O2M`) output head, and its quantized conversions used the MSE quantization scheme.
 
 ## Results
 

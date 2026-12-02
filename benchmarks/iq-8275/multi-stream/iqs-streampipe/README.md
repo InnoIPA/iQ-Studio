@@ -33,12 +33,12 @@ The benchmark uses two edge AI platforms with the configurations shown below.
 
 | **Platform**        | NVIDIA Jetson Orin NX 16GB | IQ-8275                               |
 |:--------------------|:---------------------------|:--------------------------------------|
-| **SoM / SoC**       | NVIDIA Jetson Orin NX 16GB | Qualcomm Dragonwing IQ-8275 |
+| **SoM / SoC**       | NVIDIA Jetson Orin NX 16GB | Qualcomm Dragonwing IQ-8275 (QCS8275-0-AC) |
 | **Power plan**      | MAXN                       | Normal                                |
 | **Processor cores** | 8 (8× Cortex-A78AE)        | 8 (4× Cortex-A78C + 4× Cortex-A55)    |
 | **AI accelerator**  | GPU                        | NPU (Qualcomm Hexagon)                |
 | **AI runtime**      | TensorRT 10.3.0.30         | TFLite 2.16.1 (QNN 2.50)              |
-| **AI performance**  | 50 TOPS (INT8, dense)      | Up to 40 TOPS (INT8, dense)           |
+| **AI performance**  | 50 TOPS (INT8, dense)      | 20 TOPS (INT8, dense)                 |
 | **BSP / SDK**       | L4T R36.4.3                |                                       |
 | **Linux kernel**    | 5.15.148-tegra (PREEMPT)   | 6.18.44-gb6e015a3cb19-dirty (PREEMPT) |
 

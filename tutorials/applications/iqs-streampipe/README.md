@@ -9,15 +9,11 @@
 Streampipe is a C++ GStreamer and OpenCV-based multi-stream video processing pipeline. It supports real-time video input from UVC cameras or video files, and displays composite video output using a GStreamer compositor.
 
 The set IDs are ordered on the screen from left to right, then from top to bottom
->Note: The demo GIF may take some time to load. If it does not appear immediately, please wait.
+> Note: The demo GIF may take some time to load. If it does not appear immediately, please wait.
 
-<br />
-<div align="center"><img width="80%" height="80%" src="./fig/image0.png"></div>
-<br />
+<div align="center"><img width="80%" src="./fig/image0.png"></div>
 
-<br />
-<div align="center"><img width="80%" height="80%" src="./fig/gif0.gif"></div>
-<br />
+<div align="center"><img width="80%" src="./fig/gif0.gif"></div>
 
 # How to Deploy
 
@@ -54,13 +50,13 @@ cd iQ-Studio
     ```
     
 2. You will see it on the screen.
-    >Note: The demo GIF may take some time to load. If it does not appear immediately, please wait.
+    > Note: The demo GIF may take some time to load. If it does not appear immediately, please wait.
     
-    ![Recording 2025-08-13 at 15.22.58.gif](./fig/gif1.gif)
+    ![iQS-Streampipe showing nine video channels with person detection and FPS overlay](./fig/gif1.gif)
 
 # How to Change the Custom Model and Video Source
 
-For advanced features and usage examples, visit this [page](../../sdks/iqs-streampipe/README.md) to learn more.
+For advanced features and usage examples, see the [iqs-streampipe SDK guide](../../sdks/iqs-streampipe/README.md) to learn more.
 
 # Known Issue
 The current Qualcomm codec driver may, under certain conditions, cause the system to restart unexpectedly. If this occurs, re-run the process to continue.

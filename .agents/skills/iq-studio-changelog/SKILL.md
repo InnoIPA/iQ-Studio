@@ -15,7 +15,7 @@ Expected output: a markdown block ready to paste under a new `## vX.Y.Z` heading
 
 Use this skill when the user asks for a changelog, release notes, version summary, or "what's new since vX.Y.Z". It complements `iq-studio-commit-log`: the commit-log skill drafts per-commit messages from a diff, this skill aggregates many commits into one user-visible release summary.
 
-Do not use this skill for commit message drafting (use `iq-studio-commit-log`) or for prose polish inside the changelog (apply `iq-studio-literacy` after the draft is ready).
+Do not use this skill for commit message drafting (use `iq-studio-commit-log`) or for prose polish inside the changelog (apply `iq-studio-docs` after the draft is ready).
 
 ## Highest Principles
 

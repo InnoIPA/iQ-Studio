@@ -38,7 +38,7 @@ bitbake -e linux-firmware | grep ^PACKAGES=
 
 1. Add the matching package to your image, in `local.conf` or the image recipe:
 
-   ```
+   ```text
    IMAGE_INSTALL:append = " linux-firmware-iwlwifi"
    ```
 
@@ -56,7 +56,7 @@ bitbake -e linux-firmware | grep ^PACKAGES=
    - lists the installed files in `FILES:${PN}`
 3. Add the recipe to your image:
 
-   ```
+   ```text
    IMAGE_INSTALL:append = " <module>-fw"
    ```
 

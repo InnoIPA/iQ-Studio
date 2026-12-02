@@ -1,3 +1,10 @@
+<!--
+ Copyright (c) 2026 Innodisk Corp.
+
+ This software is released under the MIT License.
+ https://opensource.org/licenses/MIT
+-->
+
 # Q911 Platform Quick Start Guide
 
 ## Overview
@@ -63,7 +70,7 @@ You can refer to the packing list above to see what is included in the Q911 fami
 </div>
 
 
-## Step 1: Prepare Required Items
+## Step 1. Prepare Required Items
 
 Before you get started, please make sure you have the following items:
 
@@ -72,9 +79,9 @@ Before you get started, please make sure you have the following items:
 - Ethernet cable 
 - USB Type-C cable
 - USB-to-TTL serial adapter  
-- 60W power adapter
+- 60 W power adapter
 
-## Step 2: Power On
+## Step 2. Power On
 
 Please follow the steps below to boot the system.
 

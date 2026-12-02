@@ -6,9 +6,9 @@
 -->
 # YOLOv10n INT8 Inference on GPU and NPU
 
-![output.gif](./fig/gif0.gif)
+![YOLOv10n person detection on NVIDIA Jetson AGX Orin (left) and EXMP-Q911 (right) side by side](./fig/gif0.gif)
 
->Note: The demo GIF may take some time to load. If it does not appear immediately, please wait.
+> Note: The demo GIF may take some time to load. If it does not appear immediately, please wait.
 
 Inference with the YOLOv10n model was conducted on both NVIDIA AGX Orin and Qualcomm EXMP-Q911 platforms, utilizing their respective GPU and NPU. A confidence threshold of 0.5 was applied, and the visual outputs were found to be highly comparable.
 
@@ -16,7 +16,7 @@ Inference with the YOLOv10n model was conducted on both NVIDIA AGX Orin and Qual
 
 ## Platform information
 
-- RAM: 32GB
+- RAM: 32 GB
 - TensorRT SDK Version: 8.5.2.2
 
 ### How to Use
@@ -52,7 +52,7 @@ For `v0.0.10`, run `git checkout v0.0.10` in the `iQ-Studio` directory before `.
 
 ## Platform information
 
-- RAM: 36GB
+- RAM: 36 GB
 - Qnn SDK Version: 2.38
 
 ### How to Use

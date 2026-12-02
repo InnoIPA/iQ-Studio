@@ -1,3 +1,10 @@
+<!--
+ Copyright (c) 2026 Innodisk Corp.
+
+ This software is released under the MIT License.
+ https://opensource.org/licenses/MIT
+-->
+
 # iQ-Foundry Model Selection Guide
 
 Choose the model precision and runtime that best match your application's accuracy, speed, and deployment requirements.
@@ -51,7 +58,7 @@ iQ-Foundry supports the **YOLOv10n**, **YOLOv11n**, and **YOLO26n** model varian
 > These are starting points, not safety or compliance guarantees. Test the final model with the actual camera, environment, dataset, and application requirements.
 
 > [!TIP]
-> **Faster postprocessing:** YOLOv10 and YOLO26 users can evaluate the O2O output head with the MinMax setting. O2O can reduce NMS work that removes overlapping detections, but its accuracy must be compared with the default O2M head. YOLOv11 uses its default output head, and O2O does not guarantee lower model invocation latency or a faster complete application.
+> 💡 Tip: YOLOv10 and YOLO26 users can evaluate the O2O output head with the MinMax setting. O2O can reduce NMS work that removes overlapping detections, but its accuracy must be compared with the default O2M head. YOLOv11 uses its default output head, and O2O does not guarantee lower model invocation latency or a faster complete application.
 > See [qc_mode.md](https://github.com/InnoIPA/iQ-Foundry/blob/main/docs/qc_mode.md) for guidance on choosing output flags and quantization schemes.
 
 ## Recommended Selection Process

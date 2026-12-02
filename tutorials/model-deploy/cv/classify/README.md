@@ -1,3 +1,10 @@
+<!--
+ Copyright (c) 2026 Innodisk Corp.
+
+ This software is released under the MIT License.
+ https://opensource.org/licenses/MIT
+-->
+
 # Model Deploy: How to Convert, Optimize, and Perform Inference with ResNet50 Classification Models
 
 This iQ-Studio tutorial follows the [iQ-Foundry](https://github.com/InnoIPA/iQ-Foundry) ResNet50 image classification workflow for EXMP-Q911 (Qualcomm QCS9075). It covers the default Ubuntu host flow for model preparation, quality assurance, and ADB-based inference through `./docker/iqf`.
@@ -29,7 +36,7 @@ Train it with the ImageNet mean and standard deviation and a 224 x 224 input. Do
 | Connection | USB-C for ADB-based execution |
 | QAI Hub | [Qualcomm AI Hub](https://aihub.qualcomm.com/) API token |
 
-> **Note:** This tutorial follows the Ubuntu host workflow. If you are using Windows, refer to the
+> Note: This tutorial follows the Ubuntu host workflow. If you are using Windows, refer to the
 > [iQ-Foundry Windows Host Guide](https://github.com/InnoIPA/iQ-Foundry/blob/main/Windows_host.md).
 
 ## Step 1. Connect Device

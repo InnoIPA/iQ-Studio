@@ -61,9 +61,7 @@ Before you can run `iqs-launcher`, get the iQ-Studio repository on the platform 
 
 `iqs-launcher --autotag` tries three sources in order and uses the first one that works. The log lines in the figure are the messages you see in the terminal.
 
-<br />
-<div align="center"><img width="80%" height="80%" src="./fig/iqs-image-resolution-flow.svg"></div>
-<br />
+<div align="center"><img width="80%" src="./fig/iqs-image-resolution-flow.svg"></div>
 
 | Step | Source | What happens |
 | :--- | :--- | :--- |
@@ -91,13 +89,11 @@ If the platform has network access, you do not need to do anything else. The fir
 
 Use this section when the platform has no network, or cannot reach Docker Hub. You download the image as a `.tar` archive on a host PC, transfer it to the platform, and `iqs-launcher` loads it at Step 2 without contacting Docker Hub. The `.tar` goes in the [binaries/docker-images/](../binaries/docker-images/README.md) folder.
 
-<br />
-<div align="center"><img width="80%" height="80%" src="./fig/iqs-tar-prepare-flow.svg"></div>
-<br />
+<div align="center"><img width="80%" src="./fig/iqs-tar-prepare-flow.svg"></div>
 
-### Step 1: Download the Image on a Host PC
+### Step 1. Download the Image on a Host PC
 
-> Notice: This step requires internet access on the host PC. If you cannot access Docker Hub, contact Innodisk to obtain the `.tar`.
+> Note: This step requires internet access on the host PC. If you cannot access Docker Hub, contact Innodisk to obtain the `.tar`.
 
 1. Install [skopeo](https://github.com/containers/skopeo). On an x86 Ubuntu 24.04 host:
 
@@ -134,7 +130,7 @@ Use this section when the platform has no network, or cannot reach Docker Hub. Y
 
     The result is a `.tar` file ready to transfer to the platform.
 
-### Step 2: Transfer the Archive to the Platform
+### Step 2. Transfer the Archive to the Platform
 
 1. Prepare a USB flash drive.
 2. Copy the `.tar` to the USB drive, then insert it into the platform.
@@ -181,7 +177,7 @@ Use this section when the platform has no network, or cannot reach Docker Hub. Y
             └── iqs-vlm-demo.tar  <-- your .tar
     ```
 
-### Step 3: Launch the Application
+### Step 3. Launch the Application
 
 Run `iqs-launcher` with the same version you downloaded. `iqs-launcher` finds the `.tar` at Step 2 and loads it directly.
 

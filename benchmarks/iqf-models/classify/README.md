@@ -57,7 +57,7 @@ These results provide comparison data rather than a universal model ranking. Sel
 The chart provides a visual comparison of top-1 accuracy change and model invocation latency across runtime and precision combinations.
 
 > [!NOTE]
-> **Benchmark conversion configuration:** quantized conversions used the MSE quantization scheme.
+> Note: Quantized conversions used the MSE quantization scheme.
 
 ## Results
 

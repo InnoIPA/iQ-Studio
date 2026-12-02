@@ -13,24 +13,34 @@ Expected output: Markdown that uses the right names and wording, follows reposit
 
 ## Nomenclature
 
-- Use official product names and capitalization:
-  - `NVIDIA AGX Orin`
-  - `Qualcomm Dragonwing QCS9075`
-  - `EXMP-Q911`
-  - `Jetson AGX Orin`
-  - `Hexagon HTP`
-  - `UVC Camera`
-  - `MIPI CSI-2`
-  - `iQ-Studio`
-  - `iqs-launcher`
-  - `OGenie`
-  - `GenieX`
-  - `InnoPPE`
-  - `Yocto Linux`
-  - `BSP`
-  - `QLI`
-- Avoid informal or incorrect variants such as `qcom`, `AGX ORIN`, `nvidia agx thin`, or inconsistent product casing.
+Use these names and capitalization. Qualcomm and third-party names follow the vendor's published name; Innodisk names follow the repository.
+
+- Qualcomm:
+  - `IQ-9075`, `IQ-8275` are the Dragonwing platforms. Write `Qualcomm Dragonwing IQ-9075` on first mention in a page, then `IQ-9075`. The chipsets are `QCS9075` and `QCS8275`; use them only in spec tables.
+  - `Qualcomm AI Hub`, `Qualcomm Linux`, `Hexagon NPU`, `QNN`, `QAIRT`
+- NVIDIA: `NVIDIA Jetson AGX Orin`, `NVIDIA Jetson Orin NX`. After the first mention in a page, `Jetson AGX Orin` and `Jetson Orin NX` are fine. Memory size stays attached in product names, such as `NVIDIA Jetson Orin NX 16GB`.
+- Innodisk platforms: `EXMP-Q911`, `EXEC-Q911`
+- Innodisk software: `iQ-Studio`, `iQ-Foundry`, `iqs-launcher`, `iQS-Streampipe`, `iQS-VLM`, `iQS-QVADK`, `iQS-YOLOv10n`, `InnoPPE`
+- Runtimes and tools: `LiteRT`, `ONNX Runtime`, `TensorRT`, `GenieX`, `Open WebUI`, `Docker`, `Ubuntu`, `Yocto Linux`. Use `TFLite` only for the file format, such as `.tflite`, and for version numbers.
+- Legacy name: `OGenie` appears only when describing iQ-Studio versions earlier than `v0.0.12`.
+- Interfaces and terms: `UVC Camera`, `MIPI CSI-2`, `GMSL`, `ADB`, `NPU`, `SoC`, `BSP`, `QLI`
+- Avoid informal or incorrect variants such as `qcom`, `AGX ORIN`, `NVIDIA AGX Orin`, `EXMC-Q911`, `nvidia agx thin`, `Hexagon HTP` in prose, or inconsistent product casing.
 - Do not invent new product names or abbreviations.
+
+## Copyright Header
+
+Start every documentation `.md` file with this comment, using the year 2026 for new files:
+
+```text
+<!--
+ Copyright (c) 2026 Innodisk Corp.
+
+ This software is released under the MIT License.
+ https://opensource.org/licenses/MIT
+-->
+```
+
+Do not add it to skill files, which must start with frontmatter, or to `AGENTS.md` and `CLAUDE.md`.
 
 ## Grammar
 
